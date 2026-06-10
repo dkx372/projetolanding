@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Dra. [Nome Completo] | Psicóloga Clínica CRP XXXXX | Terapia Online e Presencial</title>
+    <meta name="description" content="Encontre equilíbrio emocional com atendimento psicológico especializado para adultos, adolescentes e casais. Foco em ansiedade, depressão e bem-estar.">
+    <meta name="keywords" content="psicóloga online, psicóloga clínica, terapia online, consulta psicológica, ansiedade, depressão, saúde mental">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+<script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    primary: '#5B85AA',
+                    secondary: '#76A182',
+                    accent: '#E8D5C4',
+                    dark: '#2D3436',
+                    light: '#FDFDFD',
+                },
+                fontFamily: {
+                    sans: ['Inter', 'sans-serif'],
+                    serif: ['Playfair Display', 'serif'],
+                }
+            }
+        }
+    }
+</script>
+         
+
+   <style>
+    .hero-overlay {
+        background: linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.65)
+        );
+    }
+
+    .glass-nav {
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+
+    .card-hover {
+        transition: all 0.3s ease;
+    }
+
+    .card-hover:hover {
+        transform: translateY(-6px);
+    }
+
+    /* Botão WhatsApp */
+
+    @keyframes pulseWhatsapp {
+        0% {
+            transform: scale(1);
+        }
+
+        50% {
+            transform: scale(1.08);
+        }
+
+        100% {
+            transform: scale(1);
+        }
+    }
+
+    .whatsapp-float {
+        animation: pulseWhatsapp 2.5s infinite;
+    }
+
+    /* Rolagem suave */
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    /* Seleção de texto */
+
+    ::selection {
+        background: #5B85AA;
+        color: white;
+    }
+
+    /* Imagens */
+
+    img {
+        user-select: none;
+        -webkit-user-drag: none;
+    }
+</style>
+</head>
+
+<body class="bg-light text-dark font-sans leading-relaxed antialiased">
+
+<a href="https://wa.me/5521983974406"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="WhatsApp"
+   class="fixed bottom-6 right-6 z-50 group">
+
+    <div class="relative flex items-center justify-center
+                w-16 h-16 rounded-full
+                bg-[#25D366] text-white
+                shadow-[0_12px_35px_rgba(37,211,102,0.35)]
+                hover:scale-110 active:scale-95
+                transition-all duration-300">
+
+        <!-- Ícone -->
+        <i data-lucide="message-circle" class="w-8 h-8"></i>
+
+        <!-- Anel externo -->
+        <span class="absolute inset-0 rounded-full border-2 border-[#25D366] opacity-40 animate-ping"></span>
+
+    </div>
+
+</a>
+
+    <!-- Header -->
+    <header class="fixed w-full z-40 glass-nav border-b border-gray-100">
+        <nav class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <!-- Logo Substituível -->
+                <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center">
+                    <i data-lucide="heart" class="text-black w-6 h-6"></i>
+                </div>
+                <span class="text-xl font-serif font-bold text-black tracking-tight">
+    Dra. [Nome Completo]
+</span>
+            </div>
+
+            <!-- Menu Desktop -->
+            <div class="hidden md:flex items-center gap-8 font-medium text-gray-600 text-sm tracking-wide">
+                <a href="#sobre" class="hover:text-primary transition-colors">Sobre</a>
+                <a href="#ajuda" class="hover:text-primary transition-colors">Como ajudo</a>
+                <a href="#como-funciona" class="hover:text-primary transition-colors">A Terapia</a>
+                <a href="#faq" class="hover:text-primary transition-colors">Dúvidas</a>
+                <a href="https://wa.me/(21) 98397 - 4406" class="bg-primary text-white px-6 py-2.5 rounded-full hover:bg-dark transition-all shadow-md">
+                    Agendar Consulta
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen min-h-[600px] flex items-center justify-center text-white overflow-hidden">
+        <!-- Imagem de Fundo (Substituível) -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=1920" 
+                 alt="Psicóloga Clínica" 
+                 class="w-full h-full object-cover">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+            <h1 class="font-serif text-4xl md:text-6xl lg:text-7xl mb-6 leading-tight">
+    Atendimento psicológico com acolhimento, ética e foco no seu bem-estar.
+</h1>
+            <p class="text-lg md:text-xl mb-10 text-gray-100 font-light max-w-2xl mx-auto">
+                Atendimento psicológico humanizado para adultos, adolescentes e casais, com foco no desenvolvimento emocional e na promoção da saúde mental.
+            </p>
+            <div class="flex justify-center">
+                <a href="https://wa.me/(21) 98397 - 4406" class="bg-white text-black hover:bg-promary hover:text-white px-10 py-4 rounded-full font-bold text-lg transition-all shadow-xl flex items-center gap-2">
+                    <i data-lucide="calendar" class="w-5 h-5"></i>
+                    Agendar Minha Consulta
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre a Psicóloga -->
+    <section id="sobre" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <div class="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=800" alt="Dra. [Nome Completo]" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -bottom-6 -right-6 bg-accent p-8 rounded-2xl hidden lg:block">
+                    <p class="font-serif italic text-primary text-lg">"A terapia é um investimento em você."</p>
+                </div>
+            </div>
+            
+            <div>
+                <span class="text-primary font-bold tracking-widest uppercase text-xs mb-4 block">Sobre Mim</span>
+                <h2 class="font-serif text-4xl mb-6 text-dark leading-snug">Dra. [Nome Completo]</h2>
+                <div class="space-y-6 text-gray-600 text-lg font-light">
+                    <p>Como psicóloga clínica especialista em <strong>[Sua Especialidade]</strong>, meu objetivo é oferecer um espaço seguro e livre de julgamentos para que você possa explorar seus sentimentos e desafios.</p>
+                    <p>Meu trabalho é pautado na ética, no sigilo profissional e no respeito à individualidade. Acredito que a terapia é um processo colaborativo que visa não apenas tratar sintomas, mas promover uma vida mais autêntica e plena.</p>
+                    <div class="pt-4 border-t border-gray-100 flex flex-col gap-2">
+                        <span class="flex items-center gap-2 text-sm text-dark font-medium"><i data-lucide="award" class="w-4 h-4 text-primary"></i> Graduação em Psicologia - [Nome da Faculdade]</span>
+                        <span class="flex items-center gap-2 text-sm text-dark font-medium"><i data-lucide="check-circle" class="w-4 h-4 text-primary"></i> CRP: 00/00000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Especialidades -->
+    <section id="ajuda" class="py-24 bg-light">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl mb-4">Como a Terapia Pode Te Ajudar</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">Tratamentos especializados para diversas demandas emocionais e comportamentais.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 card-hover">
+                    <div class="w-12 h-12 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="wind" class="text-primary"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Ansiedade</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Manejo de crises, preocupações excessivas e sintomas físicos do estresse.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 card-hover">
+                    <div class="w-12 h-12 bg-secondary/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="cloud-rain" class="text-secondary"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Depressão</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Suporte para lidar com a falta de ânimo, tristeza profunda e apatia.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 card-hover">
+                    <div class="w-12 h-12 bg-accent/30 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="users" class="text-dark"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Relacionamentos</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Terapia de casal e individual para vínculos mais saudáveis e comunicação assertiva.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="bg-white p-8 rounded-3xl shadow-lg border border-gray-50 card-hover">
+                    <div class="w-12 h-12 bg-orange-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="shield" class="text-orange-600"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Autoestima</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Processo de autoconhecimento para fortalecer a autoconfiança e amor próprio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="py-24 bg-dark text-white">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="font-serif text-4xl mb-8 leading-snug italic">Um ambiente acolhedor para cuidar da sua saúde emocional com segurança, ética e profissionalismo.</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                    <div class="space-y-3">
+                        <i data-lucide="video" class="text-secondary w-8 h-8"></i>
+                        <h4 class="font-bold">Atendimento Online</h4>
+                        <p class="text-sm text-gray-400">Realize suas sessões no conforto da sua casa, com praticidade, segurança e total confidencialidade.</p>
+                    </div>
+                    <div class="space-y-3">
+                        <i data-lucide="map-pin" class="text-secondary w-8 h-8"></i>
+                        <h4 class="font-bold">Atendimento Presencial</h4>
+                        <p class="text-sm text-gray-400">Consultório preparado para proporcionar acolhimento, privacidade e conforto durante o atendimento.</p>
+                    </div>
+                    <div class="space-y-3">
+                        <i data-lucide="lock" class="text-secondary w-8 h-8"></i>
+                        <h4 class="font-bold">Ética e Confidencialidade</h4>
+                        <p class="text-sm text-gray-400">Todo o processo terapêutico é conduzido com respeito, responsabilidade e sigilo profissional.</p>
+                    </div>
+                    <div class="space-y-3">
+                        <i data-lucide="brain" class="text-secondary w-8 h-8"></i>
+                        <h4 class="font-bold">Abordagem Baseada em Evidências</h4>
+                        <p class="text-sm text-gray-400">Atendimento fundamentado em práticas reconhecidas cientificamente e em constante atualização profissional.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white/5 p-8 rounded-[40px] border border-white/10 text-center">
+                <i data-lucide="calendar-check" class="w-16 h-16 text-accent mx-auto mb-6"></i>
+                <h3 class="text-2xl font-serif mb-4 italic">Dê o primeiro passo em direção ao seu bem-estar emocional.</h3>
+                <p class="text-gray-400 mb-8">Entre em contato para esclarecer dúvidas e verificar os horários disponíveis para atendimento.</p>
+                <a href="https://wa.me/SEUNUMERO" class="bg-secondary text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-dark transition-all inline-block w-full sm:w-auto">
+                    Agendar Atendimento
+                </a>
+            </div>
+        </div>
+    </section>
+
+<!-- Como Funciona -->
+<section id="como-funciona" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+        <h2 class="font-serif text-4xl mb-16">Como funciona o atendimento</h2>
+        
+        <div class="grid md:grid-cols-4 gap-8">
+            
+            <div class="space-y-4">
+                <div class="text-5xl font-serif text-primary opacity-30">01</div>
+                <h4 class="font-bold">Primeiro Contato</h4>
+                <p class="text-gray-500 text-sm">
+                    Entre em contato pelo WhatsApp para esclarecer dúvidas e obter informações sobre o atendimento.
+                </p>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="text-5xl font-serif text-primary opacity-30">02</div>
+                <h4 class="font-bold">Agendamento</h4>
+                <p class="text-gray-500 text-sm">
+                    Escolha o melhor horário e a modalidade de atendimento, online ou presencial.
+                </p>
+            </div>
+            
+            <div class="space-y-4">
+               <div class="text-5xl font-serif text-primary opacity-30">03</div>
+                <h4 class="font-bold">Primeira Consulta</h4>
+                <p class="text-gray-500 text-sm">
+                    Um momento de acolhimento para compreender suas necessidades e objetivos terapêuticos.
+                </p>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="text-5xl font-serif text-primary opacity-30">04</div>
+                <h4 class="font-bold">Acompanhamento</h4>
+                <p class="text-gray-500 text-sm">
+                    As sessões acontecem de forma contínua, respeitando seu ritmo e promovendo seu desenvolvimento emocional.
+                </p>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-24 bg-light">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="font-serif text-4xl text-center mb-12 italic">Perguntas Frequentes</h2>
+            <div class="space-y-4">
+                <details class="group bg-white rounded-2xl border border-gray-100 p-6 shadow-lg cursor-pointer">
+                    <summary class="font-bold flex justify-between items-center list-none">
+                        Quanto tempo dura uma sessão?
+                        <i data-lucide="chevron-down" class="group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="mt-4 text-gray-500 text-sm">Cada sessão tem duração aproximada de 50 minutos.</p>
+                </details>
+                <details class="group bg-white rounded-2xl border border-gray-100 p-6 shadow-lg cursor-pointer">
+                    <summary class="font-bold flex justify-between items-center list-none">
+                        Atendimento online realmente funciona?
+                        <i data-lucide="chevron-down" class="group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="mt-4 text-gray-500 text-sm">Sim. A terapia online é reconhecida pelo Conselho Federal de Psicologia e oferece a mesma eficácia que o atendimento presencial.</p>
+                </details>
+                <details class="group bg-white rounded-2xl border border-gray-100 p-6 shadow-lg cursor-pointer">
+                    <summary class="font-bold flex justify-between items-center list-none">
+                        Como funciona o pagamento?
+                        <i data-lucide="chevron-down" class="group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="mt-4 text-gray-500 text-sm">Aceitamos Pix, transferências e cartões de crédito. O pagamento é realizado por sessão ou pacote mensal.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chamada Final -->
+    <section class="py-24 px-6 text-center bg-white">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="font-serif text-4xl md:text-5xl mb-8 leading-tight">Você não precisa enfrentar tudo sozinho.</h2>
+            <p class="text-xl text-gray-500 mb-10 font-light italic leading-relaxed">
+                A terapia é um investimento em você. O cuidado com sua saúde mental é a base para todas as outras áreas da sua vida.
+            </p>
+        </div>
+
+<!-- Rodapé -->
+<footer class="bg-gray-50 py-16 border-t border-gray-100">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-12 text-center md:text-left">
+
+        <!-- Marca -->
+        <div>
+            <span class="text-xl font-serif font-bold text-black block mb-6 tracking-tight">
+                Dra. [Nome Completo]
+            </span>
+
+            <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                Atendimento psicológico humanizado para adultos, adolescentes e casais, com foco no bem-estar emocional, autoconhecimento e qualidade de vida.
+            </p>
+
+            <div class="flex justify-center md:justify-start gap-4">
+                <a href="https://instagram.com/" target="_blank" aria-label="Instagram"
+                   class="text-primary hover:text-dark transition-colors">
+                    <i data-lucide="instagram"></i>
+                </a>
+
+                <a href="https://wa.me/5561984030010" target="_blank" aria-label="WhatsApp"
+                   class="text-black hover:text-dark transition-colors">
+                    <i data-lucide="message-circle"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Informações -->
+        <div>
+            <h5 class="font-bold mb-6 text-dark">Informações</h5>
+
+            <ul class="text-gray-500 space-y-3 text-sm">
+                <li>Dra. [Nome Completo]</li>
+                <li>Psicóloga Clínica | CRP 00/00000</li>
+                <li>Atendimento para adultos, adolescentes e casais.</li>
+                <li>Consultas online e presenciais.</li>
+            </ul>
+        </div>
+
+        <!-- Contato -->
+        <div>
+            <h5 class="font-bold mb-6 text-dark">Contato</h5>
+
+            <ul class="text-gray-500 space-y-3 text-sm">
+
+                <li>
+                    <a href="tel:+5561984030010"
+                       class="flex items-center justify-center md:justify-start gap-2 hover:text-primary transition-colors">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                        (61) 98403-0010
+                    </a>
+                </li>
+
+                <li>
+                    <a href="mailto:contato@psicologa.com.br"
+                       class="flex items-center justify-center md:justify-start gap-2 hover:text-primary transition-colors">
+                        <i data-lucide="mail" class="w-4 h-4"></i>
+                        contato@psicologa.com.br
+                    </a>
+                </li>
+
+                <li class="flex items-center justify-center md:justify-start gap-2 text-sm">
+                    <i data-lucide="map-pin" class="w-4 h-4"></i>
+                    Atendimento Online para todo o Brasil
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Rodapé Inferior -->
+    <div class="max-w-7xl mx-auto px-6 pt-12 mt-12 border-t border-gray-100 text-center">
+
+        <div class="flex flex-wrap justify-center gap-6 mb-6 text-xs text-gray-500">
+            <a href="#" class="hover:text-primary transition-colors">
+                Política de Privacidade
+            </a>
+
+            <a href="#" class="hover:text-primary transition-colors">
+                Termos de Uso
+            </a>
+        </div>
+
+        <p class="text-[11px] text-gray-400 leading-relaxed">
+            © 2026 Dra. [Nome Completo]. Todos os direitos reservados.<br>
+            Site desenvolvido em conformidade com as diretrizes do Conselho Federal de Psicologia (CFP) e a Lei Geral de Proteção de Dados (LGPD).
+        </p>
+
+    </div>
+</footer>
+
+    <script>
+        // Inicialização de Ícones
+        lucide.createIcons();
+
+        // Animação Simples de FadeIn para o Hero
+        window.onload = () => {
+            const h1 = document.querySelector('h1');
+            h1.classList.add('opacity-100');
+        }
+    </script>
+</body>
+</html>
